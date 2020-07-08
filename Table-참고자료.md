@@ -30,17 +30,17 @@ Report(Write_type)
 product category
 
 category  
-1: 국내  
-2: 해외  
+1. 국내  
+2. 해외  
 
 
 category2  
-1: 운동기구  
-2: 보조식품  
-3: 의류  
+1. 운동기구  
+2. 보조식품  
+3. 의류  
 
 
 category3  
-1: 공용  
-2: 남성  
-3: 여성  
+1. 공용  
+2. 남성  
+3. 여성  
