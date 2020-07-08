@@ -16,6 +16,7 @@ Report Cat
 8. 개인정보노출/사생활침해
 10. 불법광고/영리목적
 12. 기타
+
 ==================================
 
 Report(Write_type)
@@ -25,6 +26,7 @@ Report(Write_type)
 
 
 ==================================
+
 product category
 
 category
