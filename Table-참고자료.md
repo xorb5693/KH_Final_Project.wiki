@@ -27,14 +27,14 @@ Report(Write_type)
 ==================================
 Product category
 
-Category
-1.  국내
+category
+1. - 국내
 2.  해외
-Category2
-1.  운동기구
-2.  보조식품
-3.  의류
-Category3
-1.  공용
-2.  남성
-3.  여성
+category2
+1. - 운동기구
+2. - 보조식품
+3. - 의류
+category3
+1. - 공용
+2. - 남성
+3. - 여성
